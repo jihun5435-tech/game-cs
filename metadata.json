@@ -1,0 +1,6 @@
+{
+  "name": "심야 24시 편의점 진상 감별기",
+  "description": "새벽 편의점 아르바이트생이 되어 손님의 신분증, 쿠폰, 영수증 속 모순을 찾아 승인하거나 거절하는 단일 index.html 서류 판별 웹게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
